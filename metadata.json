@@ -1,0 +1,6 @@
+{
+  "name": "급식 한줄평 AI",
+  "description": "나이스 API로 학교 급식을 조회하고 Gemini AI가 제공하는 유머러스하고 개성 넘치는 한줄평을 감상해보세요.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
